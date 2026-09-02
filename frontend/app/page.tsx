@@ -24,9 +24,9 @@ export default function Home() {
                 </span>
               </h1>
               <p className="mt-6 max-w-xl text-lg text-ink-500 leading-relaxed">
-                I&apos;m a strategy consultant who works at the intersection of data and people. 
-                I gravitate toward problems that don't come with a playbook,
-                 turning ambiguity into action. 
+                I&apos;m a strategy consultant who works at the intersection of
+                data and people. I gravitate toward problems that don&apos;t come
+                with a playbook, turning ambiguity into action.
               </p>
 
               <div className="mt-8 flex flex-wrap items-center gap-3">
