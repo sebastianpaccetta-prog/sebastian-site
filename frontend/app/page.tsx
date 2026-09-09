@@ -15,13 +15,13 @@ export default function Home() {
               <p className="eyebrow">Strategy · Consulting · Product Management</p>
               <h1 className="h-display mt-5 text-5xl md:text-7xl leading-[1.02]">
                 Hi, I&apos;m{" "}
-                <span className="italic font-display">Sebastian</span>.
-                <br />
-                I turn complexity{" "}
                 <span className="relative inline-block">
-                  <span className="relative z-10">into clarity.</span>
+                  <span className="relative z-10 italic font-display">
+                    Sebastian Accetta
+                  </span>
                   <span className="absolute inset-x-0 bottom-[-4px] h-3 bg-accent/40 -z-0" />
                 </span>
+                .
               </h1>
               <p className="mt-6 max-w-xl text-lg text-ink-500 leading-relaxed">
                 I&apos;m a strategy consultant who works at the intersection of
